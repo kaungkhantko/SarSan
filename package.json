@@ -67,12 +67,12 @@
     "rabbit-node": "1.0.4"
   },
   "devDependencies": {
-    "@commitlint/cli": "^19.4.0",
-    "@commitlint/config-conventional": "^19.4.0",
+    "@commitlint/cli": "^21.2.2",
+    "@commitlint/config-conventional": "^21.2.2",
     "@eslint/js": "^9.8.0",
     "@types/node": "^26.2.0",
-    "eslint": "^9.8.0",
-    "eslint-config-prettier": "^9.1.0",
+    "eslint": "^10.8.1",
+    "eslint-config-prettier": "^10.1.8",
     "globals": "^17.11.0",
     "happy-dom": "^20.11.2",
     "husky": "^9.1.0",
