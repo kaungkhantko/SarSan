@@ -46,6 +46,8 @@
   ],
   "scripts": {
     "prepare": "husky",
+    "vendor": "node scripts/vendor-detector.mjs",
+    "prebuild": "node scripts/vendor-detector.mjs",
     "build": "tsup",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
@@ -61,6 +63,9 @@
     ],
     "*.{js,mjs,cjs,json,md,yml,yaml}": "prettier --write"
   },
+  "dependencies": {
+    "rabbit-node": "1.0.4"
+  },
   "devDependencies": {
     "@commitlint/cli": "^19.4.0",
     "@commitlint/config-conventional": "^19.4.0",
@@ -68,8 +73,11 @@
     "@types/node": "^22.0.0",
     "eslint": "^9.8.0",
     "eslint-config-prettier": "^9.1.0",
+    "globals": "^17.11.0",
+    "happy-dom": "^15.0.0",
     "husky": "^9.1.0",
     "lint-staged": "^15.2.0",
+    "myanmar-tools": "1.2.0",
     "prettier": "^3.3.0",
     "tsup": "^8.0.0",
     "typescript": "^5.5.0",
